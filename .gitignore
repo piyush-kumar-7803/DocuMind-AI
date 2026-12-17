@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Colab / Jupyter
+.ipynb_checkpoints/
+
+# Uploaded documents
+uploads/
+data/
+*.sqlite3
+
+# Logs
+*.log
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
